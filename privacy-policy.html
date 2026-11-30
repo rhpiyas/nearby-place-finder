@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read the Privacy Policy for Amar Pashe explaining browser geolocation, Geoapify API requests, localStorage favorites, and Google AdSense disclosures.">
+    <title>Privacy Policy | Amar Pashe</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96x96.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="stylesheet" href="style.css">
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7422869775467382"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-brand">
+            <a href="index.html" aria-label="Amar Pashe home">Amar Pashe</a>
+            <p>- Discover what's around you...</p>
+        </div>
+        <a href="index.html" class="back-home-link">
+            <i class="bi bi-arrow-left" aria-hidden="true"></i>
+            <span>Back to Home</span>
+        </a>
+    </header>
+
+    <main class="page-main">
+        <section class="page-hero" aria-labelledby="page-heading">
+            <p class="page-eyebrow">Legal &amp; Privacy</p>
+            <h1 id="page-heading">Privacy Policy</h1>
+            <p class="page-subtitle">This Privacy Policy explains accurately how Amar Pashe handles browser geolocation, third-party place discovery requests, local favorites storage, and advertising technologies.</p>
+            <p class="page-meta">Last updated: November 30, 2026</p>
+        </section>
+
+        <div class="page-sections">
+            <section class="page-card" aria-labelledby="intro-heading">
+                <h2 id="intro-heading">1. Introduction and Purpose</h2>
+                <p>Amar Pashe (<strong>&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;the website&rdquo;</strong>), developed by Rakib Hasan Piyas, is a static client-side web application designed to help you find nearby places around your current location. This Privacy Policy describes what happens to data when you browse Amar Pashe or use its place discovery features.</p>
+                <p>Amar Pashe does <strong>not</strong> require accounts, logins, or personal profiles, and we do <strong>not</strong> operate a backend server or database to collect, store, or sell your personal information.</p>
+            </section>
+
+            <section class="page-card" aria-labelledby="location-heading">
+                <h2 id="location-heading">2. Location Permission and Browser Geolocation</h2>
+                <p>To discover nearby places, Amar Pashe relies on your web browser&rsquo;s built-in Geolocation API (<code>navigator.geolocation.getCurrentPosition</code>). Location access is requested <strong>only when you click the &ldquo;Use My Location&rdquo; button</strong> and requires a secure HTTPS connection.</p>
+                <ul>
+                    <li>You decide through your browser&rsquo;s prompt whether to allow or deny location permission, and you may revoke permission at any time in your browser or device site settings.</li>
+                    <li>If you deny location permission or do not share your location, nearby place searches and viewing saved favorites cannot run, though you can still access informational pages on the website.</li>
+                </ul>
+            </section>
+
+            <section class="page-card" aria-labelledby="geoapify-heading">
+                <h2 id="geoapify-heading">3. How Location Information Is Transmitted and Stored</h2>
+                <p>Based on Amar Pashe&rsquo;s implementation, your location coordinates are handled strictly as follows:</p>
+                <ul>
+                    <li><strong>Temporary In-Memory Session Only:</strong> After you grant permission, your latitude, longitude, and accuracy values are kept temporarily in your browser&rsquo;s active memory during the current page session so the interface can calculate distances and run searches. Amar Pashe does <strong>not</strong> store your current GPS coordinates in cookies, <code>localStorage</code>, or any Amar Pashe database, and they are cleared when you close or refresh the page.</li>
+                    <li><strong>Geoapify Places API Usage:</strong> When you select a category or submit a search query, your browser sends a direct request over HTTPS to the <strong>Geoapify Places API</strong> (<code>api.geoapify.com</code>) containing your latitude, longitude, selected place category, and chosen search radius (1 km, 3 km, 5 km, or 10 km) to retrieve up to 30 nearby places.</li>
+                    <li><strong>OpenStreetMap Nominatim Reverse Geocoding:</strong> Right after your coordinates are obtained, your browser sends your latitude and longitude to the <strong>OpenStreetMap Nominatim</strong> service (<code>nominatim.openstreetmap.org</code>) to look up an approximate city, town, or area name to display on screen.</li>
+                    <li><strong>Map Display Requests:</strong> When the embedded interactive map is initialized or centered on your location and place results, your browser requests map tiles directly from <strong>OpenStreetMap</strong> tile servers.</li>
+                </ul>
+            </section>
+
+            <section class="page-card" aria-labelledby="favorites-heading">
+                <h2 id="favorites-heading">4. Favorites Functionality and Local Storage</h2>
+                <p>Amar Pashe allows you to save places using the <strong>&ldquo;Save favorite&rdquo;</strong> button on any result card. Saved favorites are stored solely in your own browser&rsquo;s <code>localStorage</code> (under the key <code>amarpashe-favorites</code>, and migrating an older <code>ashepashe-favorites</code> key if already present in your browser).</p>
+                <ul>
+                    <li>Each saved favorite entry stores a place identifier key, the selected category, and the public place details returned by Geoapify (such as place name, address, coordinates, rating, and opening hours if available).</li>
+                    <li>Favorites remain strictly on your local browser and device so you can revisit them later. They are <strong>not</strong> uploaded to or synced with any Amar Pashe server.</li>
+                    <li>You can remove saved items at any time by clicking <strong>&ldquo;Remove favorite&rdquo;</strong> or by clearing site storage/data in your browser settings.</li>
+                </ul>
+            </section>
+
+            <section class="page-card" aria-labelledby="cookies-heading">
+                <h2 id="cookies-heading">5. Cookies and Similar Technologies</h2>
+                <p>Amar Pashe&rsquo;s own application code does <strong>not</strong> set first-party HTTP cookies or operate first-party user tracking scripts. Aside from keeping your favorites in browser <code>localStorage</code> as described above, Amar Pashe itself does not create persistent tracking identifiers.</p>
+                <p>However, third-party advertising and infrastructure partners integrated on the site—particularly Google AdSense—may place or read cookies and similar technologies in your browser.</p>
+            </section>
+
+            <section class="page-card" aria-labelledby="adsense-heading">
+                <h2 id="adsense-heading">6. Google AdSense and Third-Party Advertising</h2>
+                <p>Amar Pashe uses <strong>Google AdSense</strong> (<code>pagead2.googlesyndication.com</code>) to display advertisements that help support and maintain this free service.</p>
+                <ul>
+                    <li><strong>Use of Cookies and Similar Technologies:</strong> Google and its third-party advertising partners may use cookies, web beacons, or similar technologies to serve ads, limit how often an ad is shown, measure ad performance, and deliver personalized or non-personalized ads based on your prior visits to this website or other websites on the Internet, subject to applicable settings and regional consent requirements.</li>
+                    <li><strong>Your Ad &amp; Cookie Choices:</strong> You can review and manage your ad personalization preferences through <a href="https://myadcenter.google.com/" target="_blank" rel="noreferrer">Google My Ad Center</a> / <a href="https://adssettings.google.com/" target="_blank" rel="noreferrer">Google Ads Settings</a>, learn how Google uses information from partner sites at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">Google Privacy &amp; Terms for Partner Sites</a>, or explore industry opt-out tools such as <a href="https://www.aboutads.info/choices/" target="_blank" rel="noreferrer">YourAdChoices</a> where applicable. You may also disable or clear cookies in your web browser settings.</li>
+                </ul>
+            </section>
+
+            <section class="page-card" aria-labelledby="third-party-heading">
+                <h2 id="third-party-heading">7. Third-Party Services and Their Privacy Policies</h2>
+                <p>Because Amar Pashe runs in your browser and connects to external APIs, content delivery networks (CDNs), and hosting infrastructure, those third-party providers receive the standard technical request data (such as IP address, browser user agent, and requested parameters) required to fulfill requests. Please review their privacy policies for details on their practices:</p>
+                <ul>
+                    <li><strong>Geoapify (Nearby Place Data):</strong> <a href="https://www.geoapify.com/privacy-policy" target="_blank" rel="noreferrer">Geoapify Privacy Policy</a></li>
+                    <li><strong>OpenStreetMap &amp; Nominatim (Reverse Geocoding, Map Tiles &amp; Map Links):</strong> <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noreferrer">OpenStreetMap Foundation Privacy Policy</a></li>
+                    <li><strong>Google AdSense (Advertising):</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google Privacy Policy</a></li>
+                    <li><strong>Vercel (Website Hosting):</strong> <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noreferrer">Vercel Privacy Policy</a></li>
+                    <li><strong>Static Asset CDNs:</strong> Leaflet map library via <a href="https://unpkg.com/" target="_blank" rel="noreferrer">unpkg</a> and Bootstrap Icons via <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net" target="_blank" rel="noreferrer">jsDelivr</a>.</li>
+                </ul>
+                <p>Amar Pashe also contains external links (such as OpenStreetMap place links and developer profile links in the footer and Contact Us page). We are not responsible for the privacy practices or content of external sites you choose to visit.</p>
+            </section>
+
+            <section class="page-card" aria-labelledby="security-heading">
+                <h2 id="security-heading">8. Data Security</h2>
+                <p>Amar Pashe is served over HTTPS, encrypting communication between your browser, our static host, and third-party APIs in transit. Because Amar Pashe does not collect user accounts or retain personal data on a central application server, your location is kept only in temporary browser memory and your favorites remain under your control on your own device. Nevertheless, no method of internet transmission or browser storage can be guaranteed 100% secure.</p>
+            </section>
+
+            <section class="page-card" aria-labelledby="children-heading">
+                <h2 id="children-heading">9. Children&rsquo;s Privacy</h2>
+                <p>Amar Pashe is a general-audience location utility and is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). Because we do not offer user accounts or collect personal profiles, we do not knowingly collect personal information from children. If you believe a child has shared personal information directly via email correspondence, please contact us so we can delete it promptly.</p>
+            </section>
+
+            <section class="page-card" aria-labelledby="changes-heading">
+                <h2 id="changes-heading">10. Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time if Amar Pashe&rsquo;s functionality, third-party integrations, or applicable legal requirements change. Any updates will be published on this page with a revised &ldquo;Last updated&rdquo; date.</p>
+            </section>
+
+            <section class="page-card" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">11. Contact Information</h2>
+                <p>If you have any questions or concerns about this Privacy Policy, you can contact Rakib Hasan Piyas by email at <a href="mailto:rakibhasanpiyas97@gmail.com">rakibhasanpiyas97@gmail.com</a> or visit our <a href="contact.html">Contact Us</a> page.</p>
+            </section>
+
+            <section class="page-card" aria-label="Return to place finder">
+                <div class="page-cta-row">
+                    <p>Want to head back to the nearby place finder?</p>
+                    <a href="index.html" class="action-link">
+                        <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                        <span>Return to Home</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="about.html">About Us</a>
+            <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+        </nav>
+        <div class="footer-content">
+            <p>© 2026 Rakib Hasan Piyas | All Rights Reserved &nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp; Made on Earth by Human</p>
+            <div class="social-links text-center">
+			<a href="https://rhpiyas.work/" target="_blank" rel="noreferrer" class="portfolio-link" aria-label="Visit Portfolio">
+				<i class="bi bi-briefcase"></i>
+				<span>Portfolio</span>
+			</a>
+			<a href="https://www.instagram.com/rhpiyas/" target="_blank" rel="noreferrer" class="instagram" aria-label="Instagram">
+				<i class="bi bi-instagram"></i>
+                <span>Instagram</span>
+			</a>
+			<a href="https://www.linkedin.com/in/rhpiyas/" target="_blank" rel="noreferrer" class="linkedin" aria-label="LinkedIn">
+				<i class="bi bi-linkedin"></i>
+                <span>LinkedIn</span>
+			</a>
+			<a href="https://github.com/rhpiyas" target="_blank" rel="noreferrer" class="github" aria-label="GitHub">
+				<i class="bi bi-github"></i>
+                <span>GitHub</span>
+			</a>
+			<a href="https://codeforces.com/profile/rh_piyas" target="_blank" rel="noreferrer" class="codeforces" aria-label="Codeforces">
+				<i class="bi bi-code-slash"></i>
+                <span>Codeforces</span>
+			</a>
+			<a href="mailto:rakibhasanpiyas97@gmail.com?subject=Request%20to%20contact%20you%20from%20your%20Portfolio&body=Dear%20Rakib%20Hasan%20Piyas,%0A%0A" target="_blank" rel="noreferrer" aria-label="Email">
+				<i class="bi bi-envelope"></i>
+                <span>Email</span>
+			</a>
+            </div>
+		</div>
+	</footer>
+</body>
+</html>
