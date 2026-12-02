@@ -1,3 +1,4 @@
+// Main entry point for Amar Pashe nearby place discovery.
 import { getCurrentLocation, setupLocation } from './location.js';
 import {
     fetchNearbyPlaces as requestNearbyPlaces,
